@@ -1,5 +1,9 @@
 # Pipe and Cable Range / 管线铺设范围
 
+![Pipe and Cable Range](media/cover.png)
+
+Shows pipe and cable placement limits in Deep Rock Galactic with client-side range rings.
+
 在《深岩银河》中拿起管道或电缆时，显示当前接头的铺设距离范围。只有安装者自己能看到。
 
 - **绿色外圈**表示这一段的最大长度。
